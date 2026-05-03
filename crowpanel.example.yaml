@@ -1,0 +1,10 @@
+substitutions:
+  node_name: my-crowpanel
+  friendly_name: My CrowPanel
+  timezone: Europe/London
+
+packages:
+  app: github://UglyBob79/esphome-crowpanel/crowpanel_4.2_app.yaml@master
+
+page:
+  - !include crowpanel_pages/home.yaml

@@ -1,0 +1,23 @@
+substitutions:
+  page_font: font_large
+  eink_display: epd
+  eink_buffer_size: 25%
+  eink_btn_next: btn_menu
+  eink_btn_prev: btn_exit
+  eink_btn_confirm: btn_confirm
+  eink_btn_up: btn_rotary_up
+  eink_btn_down: btn_rotary_down
+
+packages:
+  common:     github://UglyBob79/esphome-common/common/common_eink.yaml@master
+  hardware:   github://UglyBob79/esphome-common/hardware/esp32/crowpanel-4.2.yaml@master
+  eink_hw:    github://UglyBob79/esphome-eink-ui/config/lvgl_eink.yaml@master
+  eink_fonts: github://UglyBob79/esphome-eink-ui/config/fonts.yaml@master
+  eink_theme: github://UglyBob79/esphome-eink-ui/config/eink_theme.yaml@master
+
+external_components:
+  - source:
+      type: git
+      url: https://github.com/UglyBob79/esphome-eink-ui
+      ref: master
+    components: [page]
