@@ -1,6 +1,6 @@
 substitutions:
   node_name: my-crowpanel
-  friendly_name: My CrowPanel
+  friendly_node_name: My CrowPanel
   timezone: Europe/London
 
 packages:
